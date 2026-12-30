@@ -27,7 +27,9 @@ Leva menos de um minuto e não baixa nada: os dados originais já estão em `dad
 
 ## Onde desconfiar
 
-- **A espécie é a parte mais frágil.** Na África e na Arábia, quase tudo o que sobrou é ferramenta, sem osso que diga quem a fez. Contamos esses lugares como da nossa espécie, que é a leitura mais comum. A coluna `por_que` de `achados.csv` diz a regra usada em cada um.
+- **A espécie é a parte mais frágil.** Na África e na Arábia, quase tudo o que sobrou é ferramenta, sem osso que diga quem a fez. Contamos esses lugares como da nossa espécie, que é a leitura mais comum. Em 15 dos 33, a fonte não diz a espécie. A coluna `por_que` de `achados.csv` diz a regra usada em cada um.
+- **Dez lugares da Índia e da China ficaram em dúvida.** A base os dá como *Homo sapiens*, mas uma presença tão antiga da nossa espécie ali ainda é discutida. É uma escolha nossa, e dá para mudar em `quem()`, no `1_achados.py`.
+- **O mar de hoje sai 8 metros acima do real** na série que usamos, dentro da margem dela. Diferenças de poucos metros não dizem muito.
 - **Vazio no mapa não é ausência de gente.** A Europa tem mais marcas também porque foi muito mais escavada.
 - **Idades vagas ficaram de fora.** Um registro com faixa de mais de 60 mil anos não diz se o lugar é do período. Por isso a base do sul da África (SASSI), que dá uma faixa para o sítio inteiro, não entrou.
 - **Lugares próximos foram juntados.** Registros a menos de uns 33 km contam como um só. Outro corte daria outro número.
