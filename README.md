@@ -27,7 +27,7 @@ Leva menos de um minuto e não baixa nada: os dados originais já estão em `dad
 
 ## Onde desconfiar
 
-- **A espécie é a parte mais frágil.** Na África e na Arábia, quase tudo o que sobrou é ferramenta, sem osso que diga quem a fez. Contamos esses lugares como da nossa espécie, que é a leitura mais comum. Em 15 dos 33, a fonte não diz a espécie. A coluna `por_que` de `achados.csv` diz a regra usada em cada um.
+- **A espécie é a parte mais frágil.** Na África e na Arábia, quase tudo o que sobrou é ferramenta, sem osso que diga quem a fez. Contamos esses lugares como da nossa espécie, que é a leitura mais comum. Em 15 dos 33, a fonte não diz a espécie, e no mapa eles aparecem vazados (`suposta`, em `achados.json`). A coluna `por_que` de `achados.csv` diz a regra usada em cada um.
 - **Dez lugares da Índia e da China ficaram em dúvida.** A base os dá como *Homo sapiens*, mas uma presença tão antiga da nossa espécie ali ainda é discutida. É uma escolha nossa, e dá para mudar em `quem()`, no `1_achados.py`.
 - **O mar de hoje sai 8 metros acima do real** na série que usamos, dentro da margem dela. Diferenças de poucos metros não dizem muito.
 - **Vazio no mapa não é ausência de gente.** A Europa tem mais marcas também porque foi muito mais escavada.
@@ -36,7 +36,7 @@ Leva menos de um minuto e não baixa nada: os dados originais já estão em `dad
 - **As três idades do Sudão** foram lidas à mão, porque a fonte as traz em texto. Estão escritas em `1_achados.py`.
 - **Três posições** da base de Timmermann tinham erro de digitação e foram corrigidas. Também estão no script.
 
-Os outros números da história, como o tamanho dos grupos e a idade das pessoas, vêm direto dos artigos citados na página. A única conta nossa entre eles é a dos "uns 8 em 13" que passariam dos 40 anos: 65% de 13, com a média de povos recentes que está em Trinkaus (2011).
+Os outros números da história, como o tamanho dos grupos e a idade das pessoas, vêm direto dos artigos citados na página.
 
 ## De onde vêm os dados
 

@@ -93,4 +93,5 @@ if __name__ == '__main__':
     grava('registros.csv', COLUNAS, usa); grava('achados.csv', ['nome', 'lat', 'lon', 'marca', 'por_que', 'na_africa', 'registros', 'fontes', 'grupos_na_fonte'], lugares)
     p = lambda m: [[round(l['lon'], 2), round(l['lat'], 2)] for l in lugares if l['marca'] == m]
     o = dict(S=p('nossa espécie'), N=p('neandertais'), O=p('outros ou em dúvida')); o['africa'] = sum(l['na_africa'] == 'sim' for l in lugares)
+    o['suposta'] = [[round(l['lon'], 2), round(l['lat'], 2)] for l in lugares if l['marca'] == 'nossa espécie' and 'sapiens' not in l['grupos_na_fonte']]  # a fonte não diz a espécie: marca vazada no mapa
     json.dump(o, open(os.path.join(SAIDA, 'achados.json'), 'w')); print(f"{len(usa)} registros em {len(lugares)} lugares: {len(o['S'])} da nossa espécie ({o['africa']} na África), {len(o['N'])} de neandertais, {len(o['O'])} de outros ou em dúvida")
